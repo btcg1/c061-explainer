@@ -52,6 +52,26 @@ small { font-size: var(--step-small); }
 .bar .menu { display: none; font: inherit; background: var(--ink); color: var(--bg); border: 0; padding: 8px 14px; cursor: pointer; }
 .on-field .bar { background: var(--field); color: var(--field-ink); }
 
+/* ---------- the links inside one report ---------- */
+.sub { display: flex; flex-wrap: wrap; gap: 6px 22px; align-items: baseline; padding: 10px var(--m) 12px; font-size: var(--step-small); background: var(--surface); }
+.sub b { font-family: var(--display); font-weight: 400; font-size: var(--step-lead); margin-right: 8px; }
+.sub a { text-decoration: none; padding: 4px 0; border-bottom: 2px solid transparent; }
+.sub a:hover, .sub a[aria-current] { border-bottom-color: currentColor; }
+.on-field .sub { background: var(--surface); color: var(--ink); }
+
+/* ---------- the two reports side by side (home) ---------- */
+.split { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; margin: clamp(48px, 9vh, 112px) var(--m) 0; }
+.half { background: var(--surface); padding: clamp(28px, 4vw, 56px); }
+.half.dark { background: var(--field); color: var(--field-ink); }
+.half .when { font-size: var(--step-small); margin: 0 0 20px; }
+.half h2 { margin: 0 0 20px; }
+.half > p { max-width: 34ch; font-size: var(--step-lead); line-height: 1.35; margin: 0 0 28px; }
+.half ul { list-style: none; padding: 0; margin: 0; }
+.half li { margin: 0; }
+.half li a { display: block; padding: 10px 0; }
+.read.tight { padding-top: clamp(56px, 9vh, 112px); }
+@media (max-width: 760px) { .split { grid-template-columns: 1fr; } }
+
 /* ---------- masthead (home) ---------- */
 .mosaic { display: grid; grid-template-columns: 2fr 1fr 1fr 1.4fr; grid-template-rows: 1fr 1fr; height: 36vh; min-height: 260px; margin: 0 var(--m); overflow: hidden; }
 .mosaic > * { overflow: hidden; margin: 0; }
@@ -86,6 +106,8 @@ small { font-size: var(--step-small); }
 .strip { grid-column: 1 / -1; display: grid; grid-template-columns: 2fr 1fr 1fr 1.5fr; height: 30vh; min-height: 200px; margin: 0 0 clamp(40px, 7vh, 88px); overflow: hidden; }
 .strip figure { margin: 0; display: block; overflow: hidden; }
 .strip img { width: 100%; height: 100%; object-fit: cover; cursor: default; background: none; }
+.strip.two { grid-template-columns: 1fr 1fr; gap: 4px; background: var(--bg); padding: 20px var(--m); }
+.strip.two img { object-fit: contain; }
 .mast { padding-top: 0; }
 .mast .strip { margin-left: calc(-1 * var(--m)); margin-right: calc(-1 * var(--m)); }
 
