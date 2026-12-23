@@ -329,3 +329,35 @@ dl.gloss dd { grid-column: 2; margin: 0; padding: 20px 0 18px; }
   .study dl { grid-template-columns: 1fr; }
   .eq { font-size: 1.1rem; }
 }
+
+/* ---------- learning blocks (learn.py) ---------- */
+.learn { margin: 56px 0; }
+.read .learn > h3 { margin-top: 0; }
+.learn .words { margin: 0 0 20px; }
+.learn .words > div { padding: 12px 0; }
+.learn .words dt { font-weight: 500; }
+.learn .words dd { margin: 2px 0 0; }
+.parts ol { list-style: none; padding: 0; margin: 0; }
+.parts li { display: flex; justify-content: space-between; gap: 20px; margin: 0; }
+.parts li a { display: block; padding: 7px 0; }
+.parts li small { color: var(--muted); white-space: nowrap; align-self: center; }
+.mcq { background: var(--surface); padding: 22px 24px; margin: 0 0 14px; }
+.mcq fieldset { border: 0; padding: 0; margin: 0 0 16px; min-width: 0; }
+.mcq legend { font-weight: 500; padding: 0; margin: 0 0 10px; }
+.mcq label { display: flex; gap: 12px; align-items: baseline; padding: 10px 0; cursor: pointer; }
+.mcq input { accent-color: var(--ink); width: 1.1em; height: 1.1em; flex: none; transform: translateY(.15em); }
+.mcq .from, #card .from { display: block; color: var(--muted); font-size: var(--step-small); margin: 0 0 6px; }
+.fb { margin: 12px 0 0; min-height: 0; } .fb:empty { display: none; }
+.mcq .btn[disabled] { display: none; }
+.wrong { font-family: var(--display); font-size: var(--step-lead); line-height: 1.25; }
+.turn { background: var(--surface); padding: 26px 28px; }
+.read .turn h4 { margin-top: 26px; } .read .turn h4:first-child { margin-top: 0; }
+.turn .f { padding: 10px 0; }
+.turn label { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px 20px; }
+.turn .in { display: inline-flex; align-items: center; gap: 8px; }
+.turn input { width: 7.5em; border: 1px solid var(--muted); }
+.turn .fb { margin: 6px 0 0; font-size: var(--step-small); }
+.turn .f.ok .fb::before { content: "\2713  "; } .turn .f.no .fb::before { content: "\2192  "; }
+#card { margin: 0 0 28px; } #card .ask { font-family: var(--display); font-size: var(--step-lead); line-height: 1.2; }
+#card .from:focus { outline: none; }
+.due { font-weight: 500; }
